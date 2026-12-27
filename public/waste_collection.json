@@ -138,6 +138,11 @@
                 "date_iso": "2027-03-23",
                 "jour_semaine": "Mardi",
                 "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
               }
             ]
           }
@@ -8649,6 +8654,11 @@
                 "date_iso": "2027-03-23",
                 "jour_semaine": "Mardi",
                 "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
               }
             ]
           }
@@ -9814,6 +9824,11 @@
                 "date_iso": "2027-03-26",
                 "jour_semaine": "Vendredi",
                 "type": "Valorlux"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
               }
             ]
           }
@@ -10211,6 +10226,11 @@
                 "date_iso": "2027-03-18",
                 "jour_semaine": "Jeudi",
                 "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
               }
             ]
           }
@@ -65587,6 +65607,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -65801,21 +65836,6 @@
             "ics_filename": "dudelange_dudelange_an-hinnefen.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -66021,21 +66041,6 @@
             "name": "An der Foxenhiel",
             "ics_filename": "dudelange_dudelange_an-der-foxenhiel.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -66441,6 +66446,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -66654,21 +66674,6 @@
             "name": "Cité Aloyse Meyer",
             "ics_filename": "dudelange_dudelange_cit-aloyse-meyer.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -67280,6 +67285,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -67287,21 +67307,6 @@
             "name": "Op Lenkeschléi",
             "ics_filename": "dudelange_dudelange_op-lenkeschl-i.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -67715,11 +67720,6 @@
             "ics_filename": "dudelange_dudelange_place-c-cile-biever-wagner.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-08",
                 "jour_semaine": "Vendredi",
                 "type": "Valorlux"
@@ -67954,6 +67954,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -68778,6 +68793,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -69602,6 +69632,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -70021,21 +70066,6 @@
             "name": "Route de Zoufftgen",
             "ics_filename": "dudelange_dudelange_route-de-zoufftgen.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -70647,6 +70677,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -71273,21 +71318,6 @@
             "ics_filename": "dudelange_dudelange_rue-alphonse-beno-t.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -71494,21 +71524,6 @@
             "ics_filename": "dudelange_dudelange_rue-andr-gide.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -71714,11 +71729,6 @@
             "name": "Rue Andrée Viénot-Mayrisch",
             "ics_filename": "dudelange_dudelange_rue-andr-e-vi-not-mayrisch.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-08",
                 "jour_semaine": "Vendredi",
@@ -71954,6 +71964,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -71961,21 +71986,6 @@
             "name": "Rue Antoine Zinnen",
             "ics_filename": "dudelange_dudelange_rue-antoine-zinnen.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -72587,6 +72597,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -73007,21 +73032,6 @@
             "ics_filename": "dudelange_dudelange_rue-belair.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -73227,21 +73237,6 @@
             "name": "Rue Boitenberg",
             "ics_filename": "dudelange_dudelange_rue-boitenberg.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -74059,6 +74054,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -74471,6 +74481,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -74478,21 +74503,6 @@
             "name": "Rue Dominique Lang",
             "ics_filename": "dudelange_dudelange_rue-dominique-lang.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -74898,6 +74908,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -75104,6 +75129,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -75317,21 +75357,6 @@
             "name": "Rue Edison",
             "ics_filename": "dudelange_dudelange_rue-edison.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -75737,6 +75762,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -77187,21 +77227,6 @@
             "ics_filename": "dudelange_dudelange_rue-goethe.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -77613,21 +77638,6 @@
             "name": "Rue Hanzenthal",
             "ics_filename": "dudelange_dudelange_rue-hanzenthal.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -78239,6 +78249,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -78246,21 +78271,6 @@
             "name": "Rue Hubert Clement",
             "ics_filename": "dudelange_dudelange_rue-hubert-clement.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -78666,6 +78676,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -78872,6 +78897,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -79284,6 +79324,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -79902,6 +79957,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -79909,21 +79979,6 @@
             "name": "Rue Jean Origer",
             "ics_filename": "dudelange_dudelange_rue-jean-origer.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -80512,21 +80567,6 @@
             "name": "Rue Jean-Pierre Bausch",
             "ics_filename": "dudelange_dudelange_rue-jean-pierre-bausch.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -81138,6 +81178,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -81145,21 +81200,6 @@
             "name": "Rue Laurent Menager",
             "ics_filename": "dudelange_dudelange_rue-laurent-menager.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -81366,21 +81406,6 @@
             "name": "Rue Lentz",
             "ics_filename": "dudelange_dudelange_rue-lentz.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -81786,6 +81811,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -81793,21 +81833,6 @@
             "name": "Rue Lucien Wercollier",
             "ics_filename": "dudelange_dudelange_rue-lucien-wercollier.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -82221,21 +82246,6 @@
             "ics_filename": "dudelange_dudelange_rue-l-on-weirich.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -82648,21 +82658,6 @@
             "ics_filename": "dudelange_dudelange_rue-marie-berg-clausse.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -82868,21 +82863,6 @@
             "name": "Rue Marie Carmes-Heffenisch",
             "ics_filename": "dudelange_dudelange_rue-marie-carmes-heffenisch.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -83126,21 +83106,6 @@
             "ics_filename": "dudelange_dudelange_rue-marthe-bigelbach-fohrmann.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -83346,21 +83311,6 @@
             "name": "Rue Mathias Cungs",
             "ics_filename": "dudelange_dudelange_rue-mathias-cungs.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -83774,21 +83724,6 @@
             "ics_filename": "dudelange_dudelange_rue-michel-rasquin.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -83994,21 +83929,6 @@
             "name": "Rue Michel Rodange",
             "ics_filename": "dudelange_dudelange_rue-michel-rodange.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -84216,21 +84136,6 @@
             "ics_filename": "dudelange_dudelange_rue-milly-steinmetz-ludwig.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -84436,21 +84341,6 @@
             "name": "Rue Mme Mayrisch de St Hubert",
             "ics_filename": "dudelange_dudelange_rue-mme-mayrisch-de-st-hubert.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -84856,6 +84746,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -84863,21 +84768,6 @@
             "name": "Rue Nic Conrady",
             "ics_filename": "dudelange_dudelange_rue-nic-conrady.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -85084,21 +84974,6 @@
             "name": "Rue Nic. Biever",
             "ics_filename": "dudelange_dudelange_rue-nic-biever.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -85710,6 +85585,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -86534,6 +86424,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -87152,6 +87057,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -87358,6 +87278,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -87365,21 +87300,6 @@
             "name": "Rue Ry Boissaux",
             "ics_filename": "dudelange_dudelange_rue-ry-boissaux.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -87785,6 +87705,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -87792,21 +87727,6 @@
             "name": "Rue Schiller",
             "ics_filename": "dudelange_dudelange_rue-schiller.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -89242,6 +89162,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -89896,6 +89831,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -90102,6 +90052,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -90308,6 +90273,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -90514,6 +90494,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -90720,6 +90715,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -91139,21 +91149,6 @@
             "name": "Rue de l'Eglise",
             "ics_filename": "dudelange_dudelange_rue-de-l-eglise.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -91773,21 +91768,6 @@
             "ics_filename": "dudelange_dudelange_rue-de-l-ind-pendance.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -92398,6 +92378,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -92611,21 +92606,6 @@
             "name": "Rue de la Forêt",
             "ics_filename": "dudelange_dudelange_rue-de-la-for-t.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -93038,21 +93018,6 @@
             "name": "Rue de la Paix",
             "ics_filename": "dudelange_dudelange_rue-de-la-paix.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -94112,6 +94077,11 @@
                 "date_iso": "2027-03-15",
                 "jour_semaine": "Lundi",
                 "type": "Valorlux"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -94318,6 +94288,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -94524,6 +94509,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -94730,6 +94730,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -94936,6 +94951,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -95142,6 +95172,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -95355,21 +95400,6 @@
             "name": "Rue des Fleurs",
             "ics_filename": "dudelange_dudelange_rue-des-fleurs.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -95775,6 +95805,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -95981,6 +96026,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -96187,6 +96247,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -96194,21 +96269,6 @@
             "name": "Rue des Genêts",
             "ics_filename": "dudelange_dudelange_rue-des-gen-ts.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
@@ -96614,6 +96674,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -96820,6 +96895,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -97232,6 +97322,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -97438,6 +97543,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -97644,6 +97764,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -98056,6 +98191,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -98262,6 +98412,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -98468,6 +98633,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -98674,6 +98854,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -98880,6 +99075,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -99704,6 +99914,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -100116,6 +100341,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -100151,6 +100391,11 @@
               {
                 "date_iso": "2027-03-15",
                 "jour_semaine": "Lundi",
+                "type": "Valorlux"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
                 "type": "Valorlux"
               }
             ]
@@ -100358,6 +100603,21 @@
                 "date_iso": "2027-03-22",
                 "jour_semaine": "Lundi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           },
@@ -100778,21 +101038,6 @@
             "ics_filename": "dudelange_dudelange_rue-du-stade-jos-nosbaum.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -101205,21 +101450,6 @@
             "ics_filename": "dudelange_dudelange_um-kr-izbierg.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Biodéchets"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Déchets ménagers en mélange"
-              },
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-02",
                 "jour_semaine": "Samedi",
                 "type": "Déchets ménagers en mélange"
@@ -101426,11 +101656,6 @@
             "ics_filename": "dudelange_dudelange_um-tunnel.ics",
             "collectes": [
               {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
-              {
                 "date_iso": "2027-01-08",
                 "jour_semaine": "Vendredi",
                 "type": "Valorlux"
@@ -101466,11 +101691,6 @@
             "name": "Zone Industrielle Riedgen",
             "ics_filename": "dudelange_dudelange_zone-industrielle-riedgen.ics",
             "collectes": [
-              {
-                "date_iso": "2026-12-27",
-                "jour_semaine": "Dimanche",
-                "type": "Valorlux"
-              },
               {
                 "date_iso": "2027-01-08",
                 "jour_semaine": "Vendredi",
@@ -101535,6 +101755,11 @@
               {
                 "date_iso": "2027-03-15",
                 "jour_semaine": "Lundi",
+                "type": "Valorlux"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
                 "type": "Valorlux"
               }
             ]
@@ -212256,6 +212481,11 @@
                 "date_iso": "2027-03-25",
                 "jour_semaine": "Jeudi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           }
@@ -214062,6 +214292,11 @@
                 "date_iso": "2027-03-26",
                 "jour_semaine": "Vendredi",
                 "type": "Ferraille"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           }
@@ -214419,6 +214654,11 @@
                 "date_iso": "2027-03-19",
                 "jour_semaine": "Vendredi",
                 "type": "Valorlux"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
               }
             ]
           }
@@ -214924,6 +215164,11 @@
                 "date_iso": "2027-03-25",
                 "jour_semaine": "Jeudi",
                 "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Valorlux"
               }
             ]
           }
@@ -496639,6 +496884,11 @@
                 "date_iso": "2027-03-25",
                 "jour_semaine": "Jeudi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
               }
             ]
           }
@@ -528898,6 +529148,11 @@
                 "date_iso": "2027-03-18",
                 "jour_semaine": "Jeudi",
                 "type": "Biodéchets"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
               }
             ]
           }
@@ -529266,6 +529521,11 @@
                 "date_iso": "2027-03-25",
                 "jour_semaine": "Jeudi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
               }
             ]
           }
@@ -546584,6 +546844,11 @@
                 "date_iso": "2027-03-25",
                 "jour_semaine": "Jeudi",
                 "type": "Papier/Carton"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
               }
             ]
           }
@@ -548018,6 +548283,11 @@
                 "date_iso": "2027-03-25",
                 "jour_semaine": "Jeudi",
                 "type": "Valorlux"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
               }
             ]
           }
@@ -548944,6 +549214,16 @@
                 "date_iso": "2027-03-26",
                 "jour_semaine": "Vendredi",
                 "type": "Ferraille"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Papier/Carton"
               }
             ]
           }
@@ -553220,6 +553500,11 @@
                 "date_iso": "2027-03-19",
                 "jour_semaine": "Vendredi",
                 "type": "Déchets ménagers en mélange"
+              },
+              {
+                "date_iso": "2027-03-27",
+                "jour_semaine": "Samedi",
+                "type": "Biodéchets"
               }
             ]
           }
